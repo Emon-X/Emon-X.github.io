@@ -1,6 +1,7 @@
 # Md Solaiman Hossain Emon — Portfolio
 
 Source repository for the personal portfolio website of **Md Solaiman Hossain Emon**, Computer Science and Engineering undergraduate at Mawlana Bhashani Science and Technology University (MBSTU), software developer, and competitive programmer.
+**Aspiring Software Engineer | Competitive Programmer | CF Specialist**
 
 Live site: [https://emon-x.github.io](https://emon-x.github.io)
 
