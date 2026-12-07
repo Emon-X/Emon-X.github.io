@@ -1,0 +1,54 @@
+{
+  "intro": "Competitive programming has shaped how I approach problems: reasoning about constraints, handling edge cases, and choosing efficient algorithms under time pressure.",
+  "summary": {
+    "problemsSolved": "2500+",
+    "contests": "200+"
+  },
+  "platforms": [
+    {
+      "name": "Codeforces",
+      "handle": "_EmonX_",
+      "url": "https://codeforces.com/profile/_EmonX_",
+      "title": "Specialist",
+      "maxRating": null,
+      "currentRating": null
+    },
+    {
+      "name": "CodeChef",
+      "handle": "emon111",
+      "url": "https://www.codechef.com/users/emon111",
+      "title": "3 Star",
+      "maxRating": null,
+      "currentRating": null
+    },
+    {
+      "name": "AtCoder",
+      "handle": "EmonMBSTU13",
+      "url": "https://atcoder.jp/users/EmonMBSTU13",
+      "title": null,
+      "maxRating": 771,
+      "currentRating": null
+    },
+    {
+      "name": "LeetCode",
+      "handle": "Emon_07",
+      "url": "https://leetcode.com/u/Emon_07/",
+      "title": null,
+      "maxRating": null,
+      "currentRating": null
+    }
+  ],
+  "achievements": [
+    {
+      "title": "ICPC Asia Dhaka Regional Preliminary",
+      "detail": "Participated in the 2024 and 2025 preliminary contests.",
+      "year": "2024, 2025"
+    },
+    {
+      "title": "AUST Inter University Programming Contest",
+      "detail": "Placed 37th among more than 130 teams as a member of MBSTU Team 3.",
+      "year": null
+    }
+  ],
+  "judges": ["Codeforces", "AtCoder", "CodeChef", "LeetCode", "SPOJ", "Beecrowd", "VJudge"]
+}

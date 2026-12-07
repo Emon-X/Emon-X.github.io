@@ -1,0 +1,12 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local environment or secret files (never commit tokens)
+.env
+.env.*

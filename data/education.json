@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "degree": "B.Sc. in Computer Science and Engineering",
+      "institution": "Mawlana Bhashani Science and Technology University",
+      "start": null,
+      "end": null,
+      "status": "Currently enrolled in the 5th semester",
+      "cgpa": "3.25 / 4.00",
+      "cgpaNote": "After four completed semesters",
+      "courses": [
+        {
+          "group": "Core Computer Science",
+          "items": ["Data Structures and Algorithms", "Object-Oriented Programming", "Database Management Systems", "Discrete Mathematics", "Software Engineering"]
+        },
+        {
+          "group": "Programming and Software Development",
+          "items": ["Structured Programming (C)", "Advanced Programming (C++)", "Java Programming", "Algorithm Design and Analysis"]
+        },
+        {
+          "group": "Mathematics and Foundations",
+          "items": ["Linear Algebra", "Probability and Statistics", "Numerical Methods"]
+        }
+      ]
+    }
+  ]
+}
