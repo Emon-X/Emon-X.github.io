@@ -1,0 +1,37 @@
+{
+  "name": "Md Solaiman Hossain Emon",
+  "nameHighlight": "Emon",
+  "shortName": "Emon",
+  "role": "Software Developer",
+  "roles": ["Software Developer", "Competitive Programmer"],
+  "tagline": "Computer Science and Engineering undergraduate at Mawlana Bhashani Science and Technology University. I write efficient, well-structured software, grounded in data structures and algorithms.",
+  "location": "Bangladesh",
+  "photo": {
+    "src": "assets/img/profile.webp",
+    "alt": "Portrait of Md Solaiman Hossain Emon",
+    "width": 640,
+    "height": 640
+  },
+  "cv": "assets/cv/Emon_resume.pdf",
+  "about": [
+    "I am a Computer Science and Engineering undergraduate at Mawlana Bhashani Science and Technology University. My problem-solving skills have been developed through competitive programming, and I work primarily in C, C++, and Java.",
+    "I have a solid foundation in data structures, algorithms, object-oriented programming, and database management systems. I pay close attention to correctness, edge cases, and time and space complexity.",
+    "I am seeking a software engineering internship where I can apply this foundation, gain industry experience, and contribute to meaningful software."
+  ],
+  "highlights": [
+    "Data Structures and Algorithms",
+    "Object-Oriented Programming",
+    "Database Management Systems",
+    "Complexity Analysis"
+  ],
+  "contact": {
+    "email": "mdemonhossaince23013@gmail.com",
+    "phone": "01647176795",
+    "showPhone": false
+  },
+  "social": [
+    { "label": "GitHub", "url": "https://github.com/Emon-X", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/md-solaiman-hossain-emon-084713378", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:mdemonhossaince23013@gmail.com", "icon": "mail" }
+  ]
+}

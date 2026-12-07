@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#1e2228">
+  <title>Portfolio Manager | Md Solaiman Hossain Emon</title>
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="../assets/css/themes.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="./admin.css">
+
+  <script type="module" src="./admin.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#admin-main">Skip to main content</a>
+
+  <header class="admin-header">
+    <div class="admin-container admin-header__inner">
+      <div class="admin-header__brand">
+        <a class="brand" href="../" aria-label="View Live Site">
+          <span class="brand__mark" aria-hidden="true">E</span>
+          <span>Emon<span class="brand__dot" aria-hidden="true">.</span></span>
+        </a>
+        <span class="admin-header__divider" aria-hidden="true"></span>
+        <span class="admin-header__label">Portfolio Manager</span>
+      </div>
+
+      <div class="admin-header__actions">
+        <span class="connection-badge" id="connection-badge" data-state="disconnected">Disconnected</span>
+        <a class="btn btn--ghost btn--sm" href="../">View Live Site</a>
+        <button class="btn btn--outline btn--sm" id="sign-out-btn" type="button" hidden>Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="admin-main" class="admin-main" tabindex="-1">
+    <div class="admin-container admin-shell">
+      <header class="admin-intro">
+        <div>
+          <h1 class="admin-intro__title">Content <span class="accent">Manager</span></h1>
+          <p class="admin-intro__subtitle" id="admin-subtitle">
+            Manage projects, profile details, technical skills, competitive programming statistics, experience, and education.
+          </p>
+        </div>
+        <div class="admin-intro__actions" id="workspace-actions" hidden>
+          <button class="btn btn--ghost btn--sm" id="switch-to-token-btn" type="button" hidden>
+            Sign In with Token
+          </button>
+          <button class="btn btn--outline btn--sm" id="reload-repo-btn" type="button">
+            Reload from Repo
+          </button>
+        </div>
+      </header>
+
+      <div
+        id="status-banner"
+        class="status-banner status-banner--info"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+        hidden
+      ></div>
+
+      <!-- Unauthenticated View: Fine-grained PAT Login & Read-Only Preview -->
+      <section id="login-view" class="admin-auth" aria-labelledby="login-title">
+        <form id="login-form" class="admin-card admin-auth__card" novalidate>
+          <div class="admin-card__head">
+            <div>
+              <h2 id="login-title" class="admin-card__title">GitHub Repository Access</h2>
+              <p class="admin-card__subtitle">
+                Authenticate with a fine-grained Personal Access Token scoped to this repository.
+              </p>
+            </div>
+          </div>
+
+          <div class="admin-stack">
+            <div class="field">
+              <label class="field__label" for="pat-input">
+                Personal Access Token <span class="field__req" aria-hidden="true">*</span>
+              </label>
+              <div class="admin-input-row">
+                <input
+                  class="field__control admin-input-row__control"
+                  id="pat-input"
+                  name="token"
+                  type="password"
+                  autocomplete="off"
+                  spellcheck="false"
+                  required
+                  placeholder="github_pat_..."
+                  aria-describedby="pat-hint"
+                >
+                <button
+                  class="btn btn--outline btn--sm admin-input-row__toggle"
+                  id="toggle-pat-btn"
+                  type="button"
+                  aria-pressed="false"
+                  aria-controls="pat-input"
+                >
+                  Show
+                </button>
+              </div>
+              <p class="field__hint" id="pat-hint">
+                Required permission: Repository access to this site only, with <code>Contents</code> set to Read and write.
+              </p>
+            </div>
+
+            <details class="admin-details" id="repo-settings-details">
+              <summary class="admin-details__summary">Repository Target Settings</summary>
+              <div class="admin-details__body">
+                <div class="field-row">
+                  <div class="field">
+                    <label class="field__label" for="repo-owner">Owner</label>
+                    <input
+                      class="field__control"
+                      id="repo-owner"
+                      name="owner"
+                      type="text"
+                      autocomplete="off"
+                      spellcheck="false"
+                      value="Emon-X"
+                      required
+                    >
+                  </div>
+                  <div class="field">
+                    <label class="field__label" for="repo-name">Repository</label>
+                    <input
+                      class="field__control"
+                      id="repo-name"
+                      name="repo"
+                      type="text"
+                      autocomplete="off"
+                      spellcheck="false"
+                      value="Emon-X.github.io"
+                      required
+                    >
+                  </div>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="repo-branch">Branch</label>
+                  <input
+                    class="field__control"
+                    id="repo-branch"
+                    name="branch"
+                    type="text"
+                    autocomplete="off"
+                    spellcheck="false"
+                    value="main"
+                    required
+                  >
+                </div>
+              </div>
+            </details>
+
+            <div class="checkbox-field">
+              <input type="checkbox" id="remember-token" name="remember">
+              <label for="remember-token">
+                Remember token on this browser (<code>localStorage</code>). Leave unchecked to clear when this tab closes (<code>sessionStorage</code>).
+              </label>
+            </div>
+
+            <div class="admin-auth__actions">
+              <button class="btn btn--primary" id="connect-btn" type="submit">
+                Connect to Repository
+              </button>
+              <button class="btn btn--outline" id="preview-local-btn" type="button">
+                Preview Read-Only (Local Files)
+              </button>
+            </div>
+
+            <div class="admin-security-note">
+              <p>
+                <strong>Security notice:</strong> Your Personal Access Token remains strictly in this browser's storage and is transmitted only to <code>https://api.github.com</code> over HTTPS. Never share or commit tokens. For step-by-step setup instructions, refer to <a href="../DOCS.md">DOCS.md</a>.
+              </p>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Authenticated / Local Preview Workspace View -->
+      <section id="workspace-view" class="admin-layout" aria-label="Content editors" hidden>
+        <div class="admin-tabs" id="admin-tablist" role="tablist" aria-label="Portfolio sections">
+          <button
+            class="admin-tab"
+            role="tab"
+            type="button"
+            id="tab-projects"
+            data-tab="projects"
+            aria-controls="panel-projects"
+            aria-selected="true"
+            tabindex="0"
+          >
+            Projects
+          </button>
+          <button
+            class="admin-tab"
+            role="tab"
+            type="button"
+            id="tab-profile"
+            data-tab="profile"
+            aria-controls="panel-profile"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Profile &amp; Contact
+          </button>
+          <button
+            class="admin-tab"
+            role="tab"
+            type="button"
+            id="tab-skills"
+            data-tab="skills"
+            aria-controls="panel-skills"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Skills
+          </button>
+          <button
+            class="admin-tab"
+            role="tab"
+            type="button"
+            id="tab-cp"
+            data-tab="cp"
+            aria-controls="panel-cp"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Competitive Programming
+          </button>
+          <button
+            class="admin-tab"
+            role="tab"
+            type="button"
+            id="tab-experience"
+            data-tab="experience"
+            aria-controls="panel-experience"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Experience
+          </button>
+          <button
+            class="admin-tab"
+            role="tab"
+            type="button"
+            id="tab-education"
+            data-tab="education"
+            aria-controls="panel-education"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            Education
+          </button>
+        </div>
+
+        <div class="admin-panels">
+          <section
+            class="admin-panel"
+            role="tabpanel"
+            id="panel-projects"
+            aria-labelledby="tab-projects"
+            tabindex="0"
+          ></section>
+          <section
+            class="admin-panel"
+            role="tabpanel"
+            id="panel-profile"
+            aria-labelledby="tab-profile"
+            tabindex="0"
+            hidden
+          ></section>
+          <section
+            class="admin-panel"
+            role="tabpanel"
+            id="panel-skills"
+            aria-labelledby="tab-skills"
+            tabindex="0"
+            hidden
+          ></section>
+          <section
+            class="admin-panel"
+            role="tabpanel"
+            id="panel-cp"
+            aria-labelledby="tab-cp"
+            tabindex="0"
+            hidden
+          ></section>
+          <section
+            class="admin-panel"
+            role="tabpanel"
+            id="panel-experience"
+            aria-labelledby="tab-experience"
+            tabindex="0"
+            hidden
+          ></section>
+          <section
+            class="admin-panel"
+            role="tabpanel"
+            id="panel-education"
+            aria-labelledby="tab-education"
+            tabindex="0"
+            hidden
+          ></section>
+        </div>
+      </section>
+
+      <noscript>
+        <p class="notice notice--error">
+          The Portfolio Manager requires JavaScript to communicate with the GitHub REST API and edit site content.
+        </p>
+      </noscript>
+    </div>
+  </main>
+</body>
+</html>

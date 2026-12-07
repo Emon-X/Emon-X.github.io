@@ -1,0 +1,41 @@
+{
+  "groups": [
+    {
+      "title": "Programming Languages",
+      "icon": "code",
+      "items": ["C", "C++", "Java"]
+    },
+    {
+      "title": "Core Concepts",
+      "icon": "layers",
+      "items": [
+        "Data Structures and Algorithms",
+        "Object-Oriented Programming",
+        "Database Management Systems",
+        "Time and Space Complexity Analysis",
+        "Problem Solving"
+      ]
+    },
+    {
+      "title": "Algorithmic Techniques",
+      "icon": "chart",
+      "items": [
+        "Arrays and Strings",
+        "Greedy Algorithms",
+        "Recursion and Backtracking",
+        "Graph Algorithms",
+        "Dynamic Programming"
+      ]
+    },
+    {
+      "title": "Databases",
+      "icon": "database",
+      "items": ["Oracle SQL Developer", "SQL Server"]
+    },
+    {
+      "title": "Tools",
+      "icon": "tool",
+      "items": ["Git", "GitHub", "Visual Studio Code"]
+    }
+  ]
+}

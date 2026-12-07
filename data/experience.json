@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "id": "orangebd-software-developer",
+      "role": "Software Developer",
+      "organization": "Orangebd Software Development",
+      "location": null,
+      "type": null,
+      "start": null,
+      "end": null,
+      "current": null,
+      "summary": "Development of a chatbot based on retrieval-augmented generation (RAG).",
+      "points": [],
+      "tech": []
+    },
+    {
+      "id": "programming-mentor",
+      "role": "Programming Mentor",
+      "organization": null,
+      "location": null,
+      "type": null,
+      "start": "2025",
+      "end": null,
+      "current": true,
+      "summary": "I conduct programming classes for junior students, covering C and C++ fundamentals, introductory data structures, and algorithmic problem-solving techniques.",
+      "points": [],
+      "tech": ["C", "C++"]
+    }
+  ]
+}

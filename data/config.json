@@ -1,0 +1,19 @@
+{
+  "siteUrl": "https://emon-x.github.io",
+  "theme": "dark",
+  "formspreeEndpoint": "",
+  "github": {
+    "owner": "Emon-X",
+    "repo": "Emon-X.github.io",
+    "branch": "main"
+  },
+  "sections": [
+    { "id": "about", "navLabel": "About", "heading": ["About", "me"], "enabled": true },
+    { "id": "skills", "navLabel": "Skills", "heading": ["Technical", "skills"], "enabled": true },
+    { "id": "cp", "navLabel": "Competitive Programming", "navShort": "CP", "heading": ["Competitive", "programming"], "enabled": true },
+    { "id": "experience", "navLabel": "Experience", "heading": ["Work", "experience"], "enabled": true },
+    { "id": "projects", "navLabel": "Projects", "heading": ["Recent", "projects"], "enabled": true },
+    { "id": "education", "navLabel": "Education", "heading": ["My", "education"], "enabled": true },
+    { "id": "contact", "navLabel": "Contact", "heading": ["Get in", "touch"], "enabled": true }
+  ]
+}
