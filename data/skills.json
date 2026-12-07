@@ -3,7 +3,11 @@
     {
       "title": "Programming Languages",
       "icon": "code",
-      "items": ["C", "C++", "Java"]
+      "items": [
+        "C",
+        "C++",
+        "Java"
+      ]
     },
     {
       "title": "Core Concepts",
@@ -30,12 +34,20 @@
     {
       "title": "Databases",
       "icon": "database",
-      "items": ["Oracle SQL Developer", "SQL Server"]
+      "items": [
+        "Oracle SQL Developer",
+        "SQL Server",
+        "Postgres"
+      ]
     },
     {
       "title": "Tools",
       "icon": "tool",
-      "items": ["Git", "GitHub", "Visual Studio Code"]
+      "items": [
+        "Git",
+        "GitHub",
+        "Visual Studio Code"
+      ]
     }
   ]
 }
