@@ -1,18 +1,50 @@
 {
   "items": [
     {
+      "id": "acm-lab-ranking-system",
+      "title": "ACM Lab Ranking System",
+      "shortDescription": "A competitive programming ranking platform built for CP COMMUNITY. It tracks participants across VJudge contests, Codeforces, and AtCoder — automatically calculating weekly points and maintaining a live leaderboard.",
+      "longDescription": "**Key feature**\n->When a weekly VJudge contest ends, results are scraped automatically and everyone's solve counts and points are updated\n\n\n->Codeforces and AtCoder ratings/solves are pulled via their public APIs (AtCoder synced via a scheduled GitHub Actions job — see AtCoder Rating Sync)\n\n\n->Live leaderboard ranking all participants by weekly points",
+      "tech": [
+        "FastAPI + SQLAlchemy (PostgreSQL)",
+        "React 19 + Vite + Tailwind CSS",
+        "GitHub Actions",
+        "JWT",
+        "httpx + VJudge internal API"
+      ],
+      "category": "Web Application",
+      "liveUrl": "https://ranking-system-zeta.vercel.app",
+      "githubUrl": "https://github.com/Emon-X/Ranking_System",
+      "featured": true,
+      "order": 1,
+      "date": null,
+      "images": [
+        "assets/projects/acm-lab-ranking-system-1796611717535-1.webp",
+        "assets/projects/acm-lab-ranking-system-1796611720202-2.webp",
+        "assets/projects/acm-lab-ranking-system-1796611722979-3.webp",
+        "assets/projects/acm-lab-ranking-system-1796611725376-4.webp"
+      ],
+      "imageAlt": ""
+    },
+    {
       "id": "offline-online-judge-simulator",
       "title": "Offline Online Judge Simulator",
       "shortDescription": "A desktop application that compiles, runs, and judges C, C++, and Java submissions offline, simulating the behaviour of an online judge.",
       "longDescription": "A desktop-based offline judge system built with Java Swing. It accepts source code in C, C++, and Java and automates compilation, execution, and verdict generation to simulate the behaviour of a competitive programming judge.\n\n**Key features**\n\n- Automated compilation and execution of C, C++, and Java submissions\n- Strict time-limit enforcement for every run\n- Verdict generation: Accepted (AC), Wrong Answer (WA), Time Limit Exceeded (TLE), and Compilation Error (CE)\n- Process management and file-based input and output handling",
-      "tech": ["Java", "Java Swing"],
+      "tech": [
+        "Java",
+        "Java Swing"
+      ],
       "category": "Desktop Application",
       "liveUrl": null,
       "githubUrl": "https://github.com/Emon-X/Offline-OJ",
       "featured": true,
-      "order": 1,
+      "order": 2,
       "date": null,
-      "images": ["assets/projects/offline-oj-1.webp", "assets/projects/offline-oj-2.webp"],
+      "images": [
+        "assets/projects/offline-oj-1.webp",
+        "assets/projects/offline-oj-2.webp"
+      ],
       "imageAlt": "Screenshot of the Offline Online Judge Simulator interface"
     },
     {
@@ -20,12 +52,14 @@
       "title": "Multi-Functional Converter Application",
       "shortDescription": "A console application in C that performs currency, weight, temperature, number system, and unit conversions.",
       "longDescription": "A console-based converter written in C as the Structured Programming project in semester 2.1. It supports currency, weight, temperature, number system, and general unit conversions.\n\n**Engineering focus**\n\n- Modular function design with a clear separation of each converter\n- Input validation to reject malformed or out-of-range values\n- Correct and efficient conversion logic",
-      "tech": ["C"],
+      "tech": [
+        "C"
+      ],
       "category": "Console Application",
       "liveUrl": null,
       "githubUrl": null,
       "featured": false,
-      "order": 2,
+      "order": 3,
       "date": null,
       "images": [],
       "imageAlt": ""
