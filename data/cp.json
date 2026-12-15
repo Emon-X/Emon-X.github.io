@@ -46,9 +46,22 @@
     },
     {
       "title": "AUST Inter University Programming Contest",
-      "detail": "Placed 37th among more than 130 teams as a member of MBSTU Team 3.",
+      "detail": "Placed 37th among more than 130 teams as a member of MBSTU_Team3.",
       "year": null
+    },
+    {
+      "title": "NSUCEC Cybernauts IUPC",
+      "detail": "Placed 59th among more than 147  teams as a member of Name_Nai.",
+      "year": "2026"
     }
   ],
-  "judges": ["Codeforces", "AtCoder", "CodeChef", "LeetCode", "SPOJ", "Beecrowd", "VJudge"]
+  "judges": [
+    "Codeforces",
+    "AtCoder",
+    "CodeChef",
+    "LeetCode",
+    "SPOJ",
+    "Beecrowd",
+    "VJudge"
+  ]
 }
